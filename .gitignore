@@ -1,0 +1,84 @@
+# =========================
+# Python / Backend
+# =========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Database
+# =========================
+
+*.db
+*.sqlite3
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# FastAPI / Uvicorn
+# =========================
+
+*.pid
+
+# =========================
+# Frontend (Vite + React)
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# =========================
+# Node (general)
+# =========================
+
+node_modules/
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# Misc
+# =========================
+
+coverage/
+.cache/
